@@ -2,7 +2,7 @@ h1. プラグインの作り方
 
 h2. 基本
 
-twicli のプラグインは、本体 JavaScript を読み込んだあとに <script src="..."> の形で読み込まれます。
+twicli のプラグインは、本体 JavaScript を読み込んだあとに &lt;script src="..."&gt; の形で読み込まれます。
 
 設定画面（「+」タブ）の Preferences というところをクリックして、Plugins という欄に URL を追加することで導入できます。
 
