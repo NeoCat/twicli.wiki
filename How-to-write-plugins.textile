@@ -14,8 +14,7 @@ registerPlugin を使って、挙動をフックできます。
 
 例えばプラグインでこのように書くと、
 
-pre.
-  registerPlugin({
+pre. registerPlugin({
     newMessageElement : findShortUrls
   });
 
