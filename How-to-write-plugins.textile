@@ -2,7 +2,7 @@ h1. プラグインの作り方
 
 h2. 基本
 
-twicli のプラグインは、本体 JavaScript を読み込んだあとに &lt;script src="..."&gt; の形で読み込まれます。
+twicli のプラグインは、本体 JavaScript を読み込んだあとに <script src="..."> の形で読み込まれます。
 
 設定画面（「+」タブ）の Preferences というところをクリックして、Plugins という欄に URL を追加することで導入できます。
 
@@ -14,9 +14,10 @@ registerPlugin を使って、挙動をフックできます。
 
 例えばプラグインでこのように書くと、
 
- registerPlugin({
-   newMessageElement : findShortUrls
- });
+pre.
+  registerPlugin({
+    newMessageElement : findShortUrls
+  });
 
 "newMessageElement" というフックポイントで findShortUrls という関数（同じプラグイン内に記述してください）が実行されます。findShortUrls に渡される引数は、tweet を表す DOM 要素と tweet オブジェクトです。代表的なフックポイントと引数を下に列挙します。
 
