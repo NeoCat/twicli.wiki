@@ -10,3 +10,4 @@ h1. twicli plugins
 
 h2. 注意
 
+- twicli の最新版でも動くかどうかは確認してません。
