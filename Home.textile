@@ -8,10 +8,10 @@ twicliに関する情報や、それらへのリンク等にお使い下さい�
 
 h2. カスタマイズ
 
-- [[プラグイン|Plugins]]
-- [[User Stylesheet]]
+* [[プラグイン|Plugins]]
+* [[User Stylesheet]]
 
 h2. 使い方
 
-- [[NGワード指定の仕方|NGWord]]
+* [[NGワード指定の仕方|NGWord]]
 
