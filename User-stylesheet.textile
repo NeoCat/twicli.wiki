@@ -1,5 +1,3 @@
-h1. twicli user stylesheets
-
 - [[twicli用CSS - ユーザースタイルシート - 配布物 - AZ store|http://az-store.nrym.org/download/user-stylesheet/twitter/twicli]]
 - [[http://d.hatena.ne.jp/scientre/20100827/twicli_stylesheet]]
 - [[Twitter / abenico: ポップアップメニューをましにした＞twicli gr ...|http://twitter.com/abenico/statuses/19747253745]]
