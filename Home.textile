@@ -1,1 +1,15 @@
-Welcome to the twicli wiki!
+h1. twicli wiki
+
+Welcome to the [[twicli|http://www.geocities.jp/twicli/index_en.html]] wiki. The contents of this page can be edited by any user of github.
+Currently contents are mainly in Japanese, sorry.
+
+このページは[[twicli|http://www.geocities.jp/twicli/index.html]]のwikiページです。githubのユーザなら誰でも書き換え可能です。
+twicliに関する情報や、それらへのリンク等にお使い下さい。
+
+h2. カスタマイズ
+
+- [[プラグイン|Plugins]]
+- [[User Stylesheet]]
+
+h2. [[使い方|Usage]]
+
