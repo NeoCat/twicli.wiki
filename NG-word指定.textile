@@ -1,6 +1,7 @@
-- regexp.js プラグインの設定で、特定のユーザ、特定のキーワードなどをTL上から隠すことができます。
+
+* regexp.js プラグインの設定で、特定のユーザ、特定のキーワードなどをTL上から隠すことができます。
 
 h3. 参考：
 
-- [[私のtwicliの設定|http://mattz.xii.jp/node/383]]
+* [[私のtwicliの設定|http://mattz.xii.jp/node/383]]
 
