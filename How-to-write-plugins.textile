@@ -20,6 +20,10 @@ pre. registerPlugin({
 
 "newMessageElement" というフックポイントで findShortUrls という関数（同じプラグイン内に記述してください）が実行されます。findShortUrls に渡される引数は、tweet を表す DOM 要素と tweet オブジェクトです。代表的なフックポイントと引数を下に列挙します。
 
+tweet を表す DOM 要素というのは、ユーザー名、本文、アイコン、投稿時間などが入った &lt;div&gt; 要素のことです。
+
+tweet オブジェクトというのは、twitter API から受け取った JSONP をオブジェクトにしたものです。(参考 [[Twitter API Wiki | http://dev.twitter.com/doc/get/statuses/show/:id]] の XML を脳内変換してください）
+
 |_. フックポイント |_. 説明 |_. 引数 (1) |_. 引数 (2) |_. 引数 (3) |_. 引数 (4) |
 | init | 初期化後、タイムライン表示前 | | | | |
 | update | 新着を取得しに行く前 | | | | |
