@@ -11,5 +11,7 @@ h2. カスタマイズ
 - [[プラグイン|Plugins]]
 - [[User Stylesheet]]
 
-h2. [[使い方|Usage]]
+h2. 使い方
+
+- [[NGワード指定の仕方|NGWord]]
 
