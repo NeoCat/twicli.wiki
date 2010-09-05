@@ -9,6 +9,7 @@ twicliに関する情報や、それらへのリンク等にお使い下さい�
 h2. カスタマイズ
 
 * [[プラグイン|Plugins]]
+** [[プラグインの作り方|How-to-write-plugins]]
 * [[User Stylesheet]]
 
 h2. 使い方
