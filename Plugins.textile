@@ -1,10 +1,10 @@
 h1. twicli plugins
 
 * [[Twitter / azu: #twicliJP これで「毎日ちゃんと」を打ち間違 ... |http://twitter.com/azu_re/statuses/23217362363]]
-** 5秒以内なら送信中止できるtwicli plugin" [[http://gist.github.com/567983]]
+** 5秒以内なら送信中止できるtwicli plugin [[http://gist.github.com/567983]]
 * [[Tweet へのリンクを in_reply_to_status_id のようにその場で展開するtweet_url_reply.js|http://orera.g.hatena.ne.jp/edvakf/20100831/1283269621]]
 * [[Twitter / azu: 書いた。サイドバーとかで使っててタブが入りきらない人 ...|http://twitter.com/azu_re/statuses/22952318840]]
-** 検索結果のタブを一覧表示するタブを作るtwicli plugin(サイドバーとかで使っててタブが入りきらない人向け)" [[http://gist.github.com/564921]]
+** 検索結果のタブを一覧表示するタブを作るtwicli plugin(サイドバーとかで使っててタブが入りきらない人向け)[[http://gist.github.com/564921]]
 * [[twicil の Geotagging 機能 を Android/Google Gears で使えるようにしてみた: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/08/androidgoogle-g.html]]
 * [[twicli用のRTを省略表示するplugin作った。|http://mattz.xii.jp/node/396]]
 * [[Twitter / わだたかし: twicli のポップアップメニューに Viratt ...|http://twitter.com/_wa_/status/13418604433]]
