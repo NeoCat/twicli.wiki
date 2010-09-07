@@ -11,6 +11,12 @@ h1. twicli plugins
 ** twicli のポップアップメニューに Viratter のリンクを出すだけのプラグインなんか作ってみました。 [[http://www.amy.hi-ho.ne.jp/twada/twicli/viratter.js]] を plugin に追加してリロード。 #twicliJP
 * [[twicliを気持ち悪くする : full of universe|http://f-u.seesaa.net/article/118482725.html]]
 
+h2. プラグインの追加の方法
+
+# twicli の [+] タブを開く。
+# Preferences を開く。
+# plugins にプラグインの URL を追加。
+# [save] ボタンを押してリロード。
 
 h2. 注意
 
