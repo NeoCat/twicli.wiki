@@ -1,10 +1,14 @@
 h1. twicli plugins
 
+* [[Twitter / azu: #twicliJP これで「毎日ちゃんと」を打ち間違 ... |http://twitter.com/azu_re/statuses/23217362363]]
+** #twicliJP これで「毎日ちゃんと」を打ち間違えても大丈夫! (Firefox以外でテストしてないけど) "gist: 567983 - 5秒以内なら送信中止できるtwicli plugin - GitHub" [[http://is.gd/eYFMP]]
 * [[Tweet へのリンクを in_reply_to_status_id のようにその場で展開するtweet_url_reply.js|http://orera.g.hatena.ne.jp/edvakf/20100831/1283269621]]
 * [[Twitter / azu: 書いた。サイドバーとかで使っててタブが入りきらない人 ...|http://twitter.com/azu_re/statuses/22952318840]]
+** 書いた。サイドバーとかで使っててタブが入りきらない人向け "gist: 564921 - 検索結果のタブを一覧表示するタブを作るtwicli plugin - GitHub" [[http://is.gd/eUgA8]]
 * [[twicil の Geotagging 機能 を Android/Google Gears で使えるようにしてみた: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/08/androidgoogle-g.html]]
 * [[twicli用のRTを省略表示するplugin作った。|http://mattz.xii.jp/node/396]]
 * [[Twitter / わだたかし: twicli のポップアップメニューに Viratt ...|http://twitter.com/_wa_/status/13418604433]]
+** twicli のポップアップメニューに Viratter のリンクを出すだけのプラグインなんか作ってみました。 [[http://www.amy.hi-ho.ne.jp/twada/twicli/viratter.js]] を plugin に追加してリロード。 #twicliJP
 * [[twicliを気持ち悪くする : full of universe|http://f-u.seesaa.net/article/118482725.html]]
 
 
