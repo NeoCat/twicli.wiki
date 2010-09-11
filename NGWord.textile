@@ -1,6 +1,19 @@
 h1. NG word指定
 * regexp.js プラグインの設定で、特定のユーザ、特定のキーワードなどをTL上から隠すことができます。
 
+** Pickup pattern にNGワードを指定 (正規表現が使えます)。
+```text
+NG:^隠したいユーザ名1$|^隠したいユーザ名2$|...::1
+NG::NGワード1|NGワード2|...:1
+```
+指定の書式は [[regexp.jsプラグインその1|http://d.hatena.ne.jp/NeoCat/20090101/1230838882]], [[その2|http://d.hatena.ne.jp/NeoCat/20090101/1230913660]]を参考にして下さい。
+
+
+** さらに以下をUser Stylesheetに追加すると、NGタブを隠せます。
+```css
+ a#pickup-NG {display:none !important;}
+```
+
 h3. 参考：
 
 * [[私のtwicliの設定|http://mattz.xii.jp/node/383]]
