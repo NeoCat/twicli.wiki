@@ -1,5 +1,7 @@
 h1. twicli plugins
 
+* [[リプライがあったときに favicon とタブのタイトルを変えるプラグイン|https://twitter.com/NeoCat/statuses/24390012961]]
+** プラグイン欄に reply_favicon.js と記述。デフォルトでは無効。favicon は IE と Safari には対応してない。
 * [[Twitter / azu: #twicliJP これで「毎日ちゃんと」を打ち間違 ... |http://twitter.com/azu_re/statuses/23217362363]]
 ** 5秒以内なら送信中止できるtwicli plugin - [[http://gist.github.com/567983]]
 * [[Tweet へのリンクを in_reply_to_status_id のようにその場で展開するtweet_url_reply.js|http://orera.g.hatena.ne.jp/edvakf/20100831/1283269621]]
