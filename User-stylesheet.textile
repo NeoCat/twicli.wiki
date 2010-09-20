@@ -1,3 +1,10 @@
+* 外部スタイルシートを適用
+** Preferencesのuser stylesheet欄に@import url(〜);をを追記する。
+** 例: twicli同梱のtweetを影付きの角丸表示にする round.css を適用
+```css
+@import url(styles/round.css);
+```
+
 * [[twicli用CSS - ユーザースタイルシート - 配布物 - AZ store|http://az-store.nrym.org/download/user-stylesheet/twitter/twicli]]
 * [[twicli の表示をシンプルに (6.2)|http://d.hatena.ne.jp/scientre/20100827/twicli_stylesheet]]
 * [[Twitter / abenico: ポップアップメニューをましにした＞twicli gr ...|http://twitter.com/abenico/statuses/19747253745]]
