@@ -1,5 +1,6 @@
 h1. twicli plugins
 
+* [[全員に返信する twicli プラグイン : 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/09/twicli-8187.html]]
 * [[リプライがあったときに favicon とタブのタイトルを変えるプラグイン|https://twitter.com/NeoCat/statuses/24390012961]]
 ** プラグイン欄に reply_favicon.js と記述。デフォルトでは無効。favicon は IE と Safari には対応してない。
 * [[Twitter / azu: #twicliJP これで「毎日ちゃんと」を打ち間違 ... |http://twitter.com/azu_re/statuses/23217362363]]
