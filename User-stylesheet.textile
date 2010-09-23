@@ -1,4 +1,4 @@
-h2. プラグインの追加の方法
+h2. User stylesheetの追加方法
 
 # twicli の [+] タブを開く。
 # Preferences を開く。
