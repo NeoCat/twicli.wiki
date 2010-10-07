@@ -10,6 +10,8 @@ h2. プラグインの追加の方法
 
 h2. リンク
 
+* [[Gist のソースを表示する twicli プラグイン: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/10/gist-twicli-210.html]]
+** [[http://github.com/wa-/twicli/raw/embedsrc/plugins/embedsrc.js]]
 * [[リストを自動更新するプラグイン|http://twitter.com/_wa_/statuses/25429255153]]
 ** 標準プラグインの lists.js を [[http://github.com/wa-/twicli/raw/list-autoupdate/plugins/lists.js]] に置き換えると自動更新する。
 * [[全員に返信する twicli プラグイン : 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/09/twicli-8187.html]]
