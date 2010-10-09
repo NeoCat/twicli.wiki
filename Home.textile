@@ -15,4 +15,4 @@ h2. カスタマイズ
 h2. 使い方
 
 * [[NGワード指定の仕方|NGWord]]
-
+* [[現在見ているURLなどをtwicliに入力(twicli起動時のtweet自動入力)|TweetOnLoad]]
