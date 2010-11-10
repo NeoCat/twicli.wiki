@@ -21,7 +21,7 @@ h2. リンク
 * [[twicliを黒地に白文字にするスタイルシート - Okiraku Programming|http://d.hatena.ne.jp/NeoCat/20091231/1262241889]]
 * [[Twitter / kana: 私的twicli用スタイルシート: http://g ...|http://twitter.com/kana1/status/5409050744]]
 * [[◎ sukoburu ● twicli用のcss|http://sukoburu.heteml.jp/nos_twicli.html]]
-
+* [[Storage - Elsewhither  Twicli用CSS（+背景画像）|http://else.jimdo.com/others/storage/]] - twhirl風
 
 h2. 注意
 
