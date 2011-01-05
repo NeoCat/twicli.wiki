@@ -10,6 +10,7 @@ h2. カスタマイズ
 
 * [[プラグイン|Plugins]]
 ** [[プラグインの作り方|How-to-write-plugins]]
+** [[ショートカットキー|ShortCutKeys]]
 * [[User Stylesheet]]
 
 h2. 使い方
