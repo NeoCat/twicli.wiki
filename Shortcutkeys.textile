@@ -17,7 +17,7 @@ h2. 選択したツイートに対する操作
 | f | fav | お気に入りに追加／削除 |
 | i | In reply to | 返信元を表示 |
 | u | User | 選択したツイートのユーザのTLを表示 |
-| @ | - | 返信する(reply) |
+| e | rEply | 返信する(reply) |
 | p | Pickup | ユーザを抽出 |
 | r | Retweet | リツイート |
 | q | Quote | RT:を付けて引用 |
