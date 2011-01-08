@@ -1,5 +1,5 @@
 【公式サイト】 [[http://www.geocities.jp/twicli/]]
-プラグイン名 shortcutkey.js
+【プラグイン名】 shortcutkey.js
 
 h1. ショートカットキー一覧
 
