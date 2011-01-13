@@ -29,6 +29,8 @@ h2. リンク
 * [[twicli のポップアップメニューに Viratter のリンクを出すだけのプラグインなんか作ってみました。|http://twitter.com/_wa_/status/13418604433]]
 **  [[http://www.amy.hi-ho.ne.jp/twada/twicli/viratter.js]] を plugin に追加してリロード。
 * [[twicliを気持ち悪くする : full of universe|http://f-u.seesaa.net/article/118482725.html]]
+* URL をクリックする前にページのタイトルを確認するプラグイン。URL の横に 〉みたいなマークが付きます（リプライボタン用画像の流用です）ので、クリックすると URL をタイトルに置き換えます。
+**  [[https://gist.github.com/776022.txt]] (pagetitle.js)
 
 
 h2. 注意
