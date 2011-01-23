@@ -31,7 +31,8 @@ h2. リンク
 * [[twicliを気持ち悪くする : full of universe|http://f-u.seesaa.net/article/118482725.html]]
 * URL をクリックする前にページのタイトルを確認するプラグイン。URL の横に 〉みたいなマークが付きます（リプライボタン用画像の流用です）ので、クリックすると URL をタイトルに置き換えます。
 **  [[https://gist.github.com/776022.txt]] (pagetitle.js)
-
+* 返信する人を表示するプラグイン、リプライをTL上に自動的に展開表示するプラグイン、search.js の検索タブでリプライ表示を使えるようにするプラグイン、会話などの関連ツイートを表示するプラグイン
+** [[軽量Twitterクライアント「twicli」のプラグインを書いた - ぶろぐ。@はてな|http://d.hatena.ne.jp/tkawa/20110123/p1]]
 
 h2. 注意
 
