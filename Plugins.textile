@@ -10,8 +10,6 @@ h2. プラグインの追加の方法
 
 h2. リンク
 
-* [[軽量Twitterクライアント「twicli」のプラグインを書いた|http://d.hatena.ne.jp/tkawa/20110123/p1]]
-** 返信周りの機能改善や関連ツイート取得など、4種類のプラグイン。
 * [[Gist のソースを表示する twicli プラグイン: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/10/gist-twicli-210.html]]
 ** [[http://github.com/wa-/twicli/raw/embedsrc/plugins/embedsrc.js]]
 * [[リストを自動更新するプラグイン|http://twitter.com/_wa_/statuses/25429255153]]
