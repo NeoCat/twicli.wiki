@@ -10,6 +10,12 @@ h2. プラグインの追加の方法
 
 h2. リンク
 
+<!-- 新しい物は先頭に追記して下さい。-->
+
+* twicli用のネタバレ抑止plugin [[netabare.js - メモ用紙の裏|http://d.hatena.ne.jp/osa_k/20110219]]
+** [[https://github.com/osak/netabare.js/raw/master/netabare.js]]
+* 返信する人を表示するプラグイン、リプライをTL上に自動的に展開表示するプラグイン、search.js の検索タブでリプライ表示を使えるようにするプラグイン、会話などの関連ツイートを表示するプラグイン
+** [[軽量Twitterクライアント「twicli」のプラグインを書いた - ぶろぐ。@はてな|http://d.hatena.ne.jp/tkawa/20110123/p1]]
 * [[Gist のソースを表示する twicli プラグイン: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/10/gist-twicli-210.html]]
 ** [[http://github.com/wa-/twicli/raw/embedsrc/plugins/embedsrc.js]]
 * [[リストを自動更新するプラグイン|http://twitter.com/_wa_/statuses/25429255153]]
@@ -31,8 +37,8 @@ h2. リンク
 * [[twicliを気持ち悪くする : full of universe|http://f-u.seesaa.net/article/118482725.html]]
 * URL をクリックする前にページのタイトルを確認するプラグイン。URL の横に 〉みたいなマークが付きます（リプライボタン用画像の流用です）ので、クリックすると URL をタイトルに置き換えます。
 **  [[https://gist.github.com/776022.txt]] (pagetitle.js)
-* 返信する人を表示するプラグイン、リプライをTL上に自動的に展開表示するプラグイン、search.js の検索タブでリプライ表示を使えるようにするプラグイン、会話などの関連ツイートを表示するプラグイン
-** [[軽量Twitterクライアント「twicli」のプラグインを書いた - ぶろぐ。@はてな|http://d.hatena.ne.jp/tkawa/20110123/p1]]
+
+<!-- 新しい物は先頭に追記して下さい。-->
 
 h2. 注意
 
