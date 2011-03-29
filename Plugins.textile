@@ -12,6 +12,8 @@ h2. リンク
 
 <!-- 新しい物は先頭に追記して下さい。-->
 
+* [[URL を twicli のウィンドウの中で開くプラグイン。主にスマートフォンでお使いの方向け。従来通り新しいウィンドウでも開けます。|http://twitter.com/_wa_/status/49104095801393152]]
+** [[https://github.com/wa-/twicli/raw/android/plugins/innerlink.js]]
 * twicli用のネタバレ抑止plugin [[netabare.js - メモ用紙の裏|http://d.hatena.ne.jp/osa_k/20110219]]
 ** [[https://github.com/osak/netabare.js/raw/master/netabare.js]]
 * 返信する人を表示するプラグイン、リプライをTL上に自動的に展開表示するプラグイン、search.js の検索タブでリプライ表示を使えるようにするプラグイン、会話などの関連ツイートを表示するプラグイン
