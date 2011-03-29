@@ -33,9 +33,11 @@ tweet オブジェクトというのは、twitter API から受け取った JSON
 | newMessageElement | 新着 tweet を表示する前 | tweet DOM 要素 | tweet オブジェクト | | |
 | switchTo | タブを移動するとき | 移動するタブの DOM 要素 | | | |
 | miscTab | 設定タブに移動するとき | 設定タブの DOM 要素 | | | |
-| popup | ▼ ボタンを押してポップアップを出す前 | ポップアップの DOM 要素 | ユーザー名 | tweet ID | tweet DOM 要素 | |
+| popup | ▼ ボタンを押してポップアップを出す前 | ポップアップの DOM 要素 | ユーザー名 | tweet ID | tweet DOM 要素 |
+| newUserInfoElement | User タブでユーザー情報を表示後 | ユーザー情報の DOM 要素 | user オブジェクト | | |
+| newUserRelationship | User タブでフォロー関係を表示後 | ユーザー情報の DOM 要素 | relationship オブジェクト | | |
 
-2010年9月5日現在。増えたり変わったりする可能性があるので全部は列挙してません。twicli.js で "callPlugins" と検索すると見つかります。
+2011年3月30日現在。増えたり変わったりする可能性があるので全部は列挙してません。twicli.js で "callPlugins" と検索すると見つかります。
 
 h2. 備考
 
