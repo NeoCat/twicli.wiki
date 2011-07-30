@@ -14,7 +14,8 @@ h2. User stylesheetの追加方法
 h2. リンク
 
 <!-- 新しい物は先頭に追記して下さい。-->
-
+* [[gist: 1115831 - user CSS for twicli - multi columns view sample|https://gist.github.com/1115831]]
+** twicliをマルチコラム化するCSSのサンプル。
 * [[gist: 771444 - twicli's stylesheet for shortcutkey.js- GitHub|https://gist.github.com/771444]]
 ** プラグイン shortcutkey.js と組み合わせて使用。選択されたところだけ文字を大きくし、それ以外は最小限の表示に。
 * [[twicli用CSS - ユーザースタイルシート - 配布物 - AZ store|http://az-store.nrym.org/download/user-stylesheet/twitter/twicli]]
