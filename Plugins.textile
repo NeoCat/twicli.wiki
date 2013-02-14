@@ -13,17 +13,11 @@ h2. リンク
 <!-- 新しい物は先頭に追記して下さい。-->
 
 * [[URL を twicli のウィンドウの中で開くプラグイン。主にスマートフォンでお使いの方向け。従来通り新しいウィンドウでも開けます。|http://twitter.com/_wa_/status/49104095801393152]]
-** [[https://raw.github.com/wa-/twicli/android/plugins/innerlink.js]]
+** [[https://raw.github.com/watagashi/twicli/android/plugins/innerlink.js]]
 * twicli用のネタバレ抑止plugin [[netabare.js - メモ用紙の裏|http://d.hatena.ne.jp/osa_k/20110219]]
 ** [[https://raw.github.com/osak/netabare.js/master/netabare.js]]
 * 返信する人を表示するプラグイン、リプライをTL上に自動的に展開表示するプラグイン、search.js の検索タブでリプライ表示を使えるようにするプラグイン、会話などの関連ツイートを表示するプラグイン
 ** [[軽量Twitterクライアント「twicli」のプラグインを書いた - ぶろぐ。@はてな|http://d.hatena.ne.jp/tkawa/20110123/p1]]
-* [[Gist のソースを表示する twicli プラグイン: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/10/gist-twicli-210.html]]
-** [[https://raw.github.com/wa-/twicli/embedsrc/plugins/embedsrc.js]]
-* [[リストを自動更新するプラグイン|http://twitter.com/_wa_/statuses/25429255153]]
-** 標準プラグインの lists.js を [[https://raw.github.com/wa-/twicli/list-autoupdate/plugins/lists.js]] に置き換えると自動更新する。
-* [[全員に返信する twicli プラグイン : 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/09/twicli-8187.html]]
-** [[http://bitbucket.org/_wa_/twicli/raw/default/reply_all.js]]
 * [[リプライがあったときに favicon とタブのタイトルを変えるプラグイン|https://twitter.com/NeoCat/statuses/24390012961]]
 ** プラグイン欄に reply_favicon.js と記述。デフォルトでは無効。favicon は IE と Safari には対応してない。
 * [[Twitter / azu: #twicliJP これで「毎日ちゃんと」を打ち間違 ... |http://twitter.com/azu_re/statuses/23217362363]]
@@ -32,7 +26,7 @@ h2. リンク
 * [[Twitter / azu: 書いた。サイドバーとかで使っててタブが入りきらない人 ...|http://twitter.com/azu_re/statuses/22952318840]]
 ** 検索結果のタブを一覧表示するタブを作るtwicli plugin(サイドバーとかで使っててタブが入りきらない人向け) - [[https://raw.github.com/gist/564921/switchViewedSearches.js]]
 * [[twicil の Geotagging 機能 を Android/Google Gears で使えるようにしてみた: 「わ」の日記もどき|http://wa.cocolog-enshu.com/pseudodiary/2010/08/androidgoogle-g.html]]
-** [[https://raw.github.com/wa-/twicli/android/plugins/gearsgeo.js]]
+** [[https://raw.github.com/watagashi/twicli/android/plugins/gearsgeo.js]]
 * [[twicli用のRTを省略表示するplugin作った。|http://mattz.xii.jp/node/396]]
 * [[twicli のポップアップメニューに Viratter のリンクを出すだけのプラグインなんか作ってみました。|http://twitter.com/_wa_/status/13418604433]]
 **  [[http://www.amy.hi-ho.ne.jp/twada/twicli/viratter.js]] を plugin に追加してリロード。
