@@ -26,6 +26,7 @@ h2. 選択したツイートに対する操作
 | p | Pickup | ユーザを抽出 |
 | r | Retweet | リツイート |
 | q | Quote | RT:を付けて引用 |
+| h | Hyper Reference | ツイートのURLを挿入 |
 | d | Delete | ツイートを削除 |
 | t | Translate | 翻訳 |
 | g | Geo map | 地図表示 |
